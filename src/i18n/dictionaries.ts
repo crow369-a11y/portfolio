@@ -3,7 +3,16 @@ import type { Locale } from "@/i18n/config";
 export type Dictionary = {
   meta: { title: string; description: string };
   nav: { about: string; projects: string; journal: string; contact: string };
-  hero: { eyebrow: string; titleLineOne: string; titleLineTwo: string; role: string; description: string; explore: string; location: string };
+  hero: {
+    eyebrow: string;
+    titleLineOne: string;
+    titleLineTwo: string;
+    role: string;
+    description: string;
+    explore: string;
+    location: string;
+    scrollHint: string;
+  };
   about: { eyebrow: string; title: string; paragraphs: string[]; note: string };
   projects: {
     eyebrow: string;
