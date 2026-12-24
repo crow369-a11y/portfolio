@@ -1,3 +1,4 @@
+
 import type { Locale } from "@/i18n/config";
 
 export type ProjectCategory = "development" | "design" | "experiments";
@@ -11,6 +12,10 @@ export type Project = {
   technologies: string[];
   status: "inProgress" | "planned";
   url: string | null;
+
+  // Additional project information
+  featured?: boolean;
+  contribution?: Record<Locale, string[]>;
 };
 
 export type Post = {

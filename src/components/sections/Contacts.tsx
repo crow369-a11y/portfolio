@@ -11,7 +11,7 @@ export default function Contacts({ dictionary }: { dictionary: Dictionary }) {
           <div>
             <h2 className="contact-title">{dictionary.contact.title}</h2>
             <p className="section-description contact-description">{dictionary.contact.description}</p>
-            <a className="contact-cta" href="mailto:hello@example.com">{dictionary.contact.write}<span> ↗</span></a>
+            <a className="contact-cta" href="mailto:fva-37@yandex.ru">{dictionary.contact.write}<span> ↗</span></a>
           </div>
           <div className="contact-links-wrap">
             <p className="eyebrow">{dictionary.contact.socials}</p>

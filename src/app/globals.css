@@ -203,3 +203,62 @@ a.project-card:hover { transform: translateY(-5px); border-color: rgba(183,160,2
   .site-footer { flex-wrap: wrap; justify-content: space-between; padding: 25px 6vw; }
   .site-footer p { order: 3; width: 100%; }
 }
+
+
+
+/* Featured project */
+
+.project-card-featured {
+  border-color: rgba(190, 158, 111, 0.45);
+  background:
+    radial-gradient(
+      ellipse at top right,
+      rgba(111, 75, 135, 0.13),
+      transparent 65%
+    ),
+    var(--surface, #17131e);
+}
+
+.project-card-badges {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.project-featured {
+  color: #c9aa78;
+  font-size: 0.65rem;
+  letter-spacing: 0.1em;
+  font-weight: 600;
+}
+
+.project-contribution {
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgba(190, 158, 111, 0.2);
+}
+
+.project-contribution h4 {
+  margin-bottom: 0.8rem;
+  color: #c9aa78;
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+}
+
+.project-contribution ul {
+  display: grid;
+  gap: 0.55rem;
+  padding-left: 1.1rem;
+}
+
+.project-contribution li {
+  color: var(--muted, #aaa0b5);
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+
+.project-contribution li::marker {
+  color: #c9aa78;
+}
